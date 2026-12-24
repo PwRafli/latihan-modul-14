@@ -1,0 +1,9 @@
+export { default as FooterWrapper } from "./footerwrapper";
+export { default as FooterUtama } from "./footerutama";
+export { default as FooterLogo } from "./footerlogo";
+export { default as FooterTitle } from "./footertitle";
+export { default as FooterLink } from "./footerlink";
+export { default as FooterText } from "./footertext";
+export { default as FooterIcon } from "./footericon";
+export { default as FooterDivider } from "./footerdivider";
+export { default as FooterCopyright } from "./footercopyright";
